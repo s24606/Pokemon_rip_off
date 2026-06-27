@@ -1,0 +1,3 @@
+C:/Users/macie/Documents/GitHub/Pokemon_rip_off/cmake-build-debug/CMakeFiles/pokemony.dir
+C:/Users/macie/Documents/GitHub/Pokemon_rip_off/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/macie/Documents/GitHub/Pokemon_rip_off/cmake-build-debug/CMakeFiles/rebuild_cache.dir
